@@ -1,0 +1,20 @@
+[project]
+name = "epub2md"
+version = "0.2.0"
+description = "Convert EPUB to Markdown with optional merge, TOC jump links, CJK/English spacing autocorrection, and image handling."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "epub2md contributors"}]
+dependencies = [
+  "ebooklib>=0.18",
+  "beautifulsoup4>=4.12",
+  "markdownify>=0.11",
+  "requests>=2.31",
+  "typer>=0.12",
+  "streamlit>=1.35",
+  "pyside6>=6.7",
+]
+
+[project.scripts]
+epub2md = "epub2md.cli:main"
